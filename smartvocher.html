@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART VOUCHER - TeFa TKJ SMKN 1 Garut</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="badge-tefa">TeFa TKJ</span>
+                <h1>SMART VOUCHER</h1>
+            </div>
+            <p class="school-name">SMKN 1 GARUT • Mini ISP Kantin</p>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Internet Cepat & Hemat di Area Kantin Sekolah</h2>
+            <p>Layanan Wi-Fi Mini ISP Teaching Factory TKJ SMKN 1 Garut. Beli voucher sekarang dan nikmati diskon 5% untuk setiap transaksi!</p>
+            <a href="#area-kasir" class="btn-primary">Lihat Struk Transaksi ↓</a>
+        </div>
+    </section>
+
+    <!-- Daftar Paket Voucher -->
+    <section class="paket-section">
+        <div class="container">
+            <h3 class="section-title">Daftar Harga Voucher Wi-Fi</h3>
+            <div class="paket-grid">
+                <div class="card-paket">
+                    <h4>Voucher 1 Jam</h4>
+                    <p class="harga">Rp2.000</p>
+                    <span>Cocok untuk istirahat pertama</span>
+                </div>
+                <div class="card-paket">
+                    <h4>Voucher 3 Jam</h4>
+                    <p class="harga">Rp5.000</p>
+                    <span>Bebas browsing hingga pulang</span>
+                </div>
+                <div class="card-paket popular">
+                    <span class="tag">Terlaris</span>
+                    <h4>Voucher 1 Hari</h4>
+                    <p class="harga">Rp10.000</p>
+                    <span>Akses penuh 24 jam nonstop</span>
+                </div>
+                <div class="card-paket">
+                    <h4>Voucher 7 Hari</h4>
+                    <p class="harga">Rp25.000</p>
+                    <span>Hemat untuk 1 minggu penuh</span>
+                </div>
+                <div class="card-paket">
+                    <h4>Voucher 30 Hari</h4>
+                    <p class="harga">Rp75.000</p>
+                    <span>Paket bulanan super hemat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulir Pembelian Voucher -->
+    <section class="form-section">
+        <div class="container">
+            <div class="form-box">
+                <h3>Data Pembelian Voucher</h3>
+                <p class="form-subtitle">Lengkapi data siswa sebelum melakukan pembayaran.</p>
+                <form id="form-voucher">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nama">Nama Siswa</label>
+                            <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="kelas">Kelas</label>
+                            <input type="text" id="kelas" name="kelas" placeholder="Contoh: XI TKJ 1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="jurusan">Jurusan</label>
+                            <select id="jurusan" name="jurusan" required>
+                                <option value="">-- Pilih Jurusan --</option>
+                                <option value="TKJ">TKJ - Teknik Komputer dan Jaringan</option>
+                                <option value="RPL">RPL - Rekayasa Perangkat Lunak</option>
+                                <option value="DKV">DKV - Desain Komunikasi Visual</option>
+                                <option value="TBSM">TBSM - Teknik dan Bisnis Sepeda Motor</option>
+                                <option value="TITL">TITL - Teknik Instalasi Tenaga Listrik</option>
+                                <option value="AKL">AKL - Akuntansi dan Keuangan Lembaga</option>
+                                <option value="OTKP">OTKP - Otomatisasi dan Tata Kelola Perkantoran</option>
+                                <option value="BDP">BDP - Bisnis Daring dan Pemasaran</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="jenis-voucher">Pilih Voucher</label>
+                            <select id="jenis-voucher" name="jenis-voucher" required>
+                                <option value="">-- Pilih Paket --</option>
+                                <option value="1 Jam|2000">Voucher 1 Jam - Rp2.000</option>
+                                <option value="3 Jam|5000">Voucher 3 Jam - Rp5.000</option>
+                                <option value="1 Hari|10000">Voucher 1 Hari - Rp10.000</option>
+                                <option value="7 Hari|25000">Voucher 7 Hari - Rp25.000</option>
+                                <option value="30 Hari|75000">Voucher 30 Hari - Rp75.000</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="jumlah">Jumlah Voucher</label>
+                            <input type="number" id="jumlah" name="jumlah" min="1" max="100" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bayar">Uang Pembayaran</label>
+                            <input type="number" id="bayar" name="bayar" min="0" step="100" placeholder="Contoh: 50000" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary btn-form">Buat Transaksi</button>
+                    <p id="pesan-form" class="pesan-form" role="alert"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Area Struk Kasir -->
+    <section id="area-kasir" class="kasir-section">
+        <div class="container">
+            <div class="struk-box">
+                <div class="struk-header">
+                    <h3>STRUK PEMBAYARAN SMART VOUCHER</h3>
+                    <p>Unit Mini ISP - TeFa TKJ SMKN 1 Garut</p>
+                </div>
+
+                <!-- Seluruh isi di bawah ini diisi otomatis oleh main.js -->
+                <div class="struk-body" id="hasil-transaksi">
+                    <div class="baris">
+                        <span>Kode Transaksi</span>
+                        <strong id="out-kode">-</strong>
+                    </div>
+                    <div class="baris">
+                        <span>Nama Pelanggan</span>
+                        <strong id="out-nama">-</strong>
+                    </div>
+                    <div class="baris">
+                        <span>Jumlah Karakter Nama</span>
+                        <strong id="out-panjang-nama">-</strong>
+                    </div>
+                    <div class="baris">
+                        <span>Kelas</span>
+                        <strong id="out-kelas">-</strong>
+                    </div>
+                    <div class="baris">
+                        <span>Jurusan</span>
+                        <strong id="out-jurusan">-</strong>
+                    </div>
+                    <hr>
+                    <div class="baris">
+                        <span>Jenis Voucher</span>
+                        <strong id="out-voucher">-</strong>
+                    </div>
+                    <div class="baris">
+                        <span>Harga Satuan</span>
+                        <strong id="out-harga">-</strong>
+                    </div>
+                    <div class="baris">
+                        <span>Jumlah Beli</span>
+                        <strong id="out-jumlah">-</strong>
+                    </div>
+                    <hr>
+                    <div class="baris">
+                        <span>Subtotal</span>
+                        <strong id="out-subtotal">-</strong>
+                    </div>
+                    <div class="baris diskon">
+                        <span>Diskon (5%)</span>
+                        <strong id="out-diskon">-</strong>
+                    </div>
+                    <div class="baris">
+                        <span>Biaya Administrasi</span>
+                        <strong id="out-admin">-</strong>
+                    </div>
+                    <div class="baris total">
+                        <span>TOTAL PEMBAYARAN</span>
+                        <strong id="out-total">-</strong>
+                    </div>
+                    <hr>
+                    <div class="baris">
+                        <span>Uang Pembayaran</span>
+                        <strong id="out-bayar">-</strong>
+                    </div>
+                    <div class="baris kembalian">
+                        <span>Uang Kembalian</span>
+                        <strong id="out-kembali">-</strong>
+                    </div>
+                </div>
+
+                <div class="struk-footer">
+                    <p id="ringkasan-teks">Terima kasih telah bertransaksi di Kantin SMKN 1 Garut.</p>
+                    <small>*Isi formulir untuk membuat transaksi baru</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Teaching Factory (TeFa) TKJ - SMKN 1 Garut</p>
+    </footer>
+
+    <!-- Menghubungkan file JavaScript eksternal -->
+    <script src="main.js"></script>
+</body>
+</html>

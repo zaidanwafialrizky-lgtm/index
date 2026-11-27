@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 16px 0;
+    border-bottom: 4px solid #0284c7;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.badge-tefa {
+    background-color: #0284c7;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.logo h1 {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.school-name {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #0284c7, #0369a1);
+    color: #ffffff;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 24px;
+    color: #e0f2fe;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #facc15;
+    color: #0f172a;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #eab308;
+}
+
+/* Paket Voucher */
+.paket-section {
+    padding: 45px 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+    color: #0f172a;
+}
+
+.paket-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 16px;
+}
+
+.card-paket {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    position: relative;
+}
+
+.card-paket.popular {
+    border: 2px solid #0284c7;
+}
+
+.tag {
+    position: absolute;
+    top: -10px;
+    right: 12px;
+    background: #0284c7;
+    color: #fff;
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.card-paket h4 {
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.card-paket .harga {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0284c7;
+    margin-bottom: 6px;
+}
+
+.card-paket span {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+/* Formulir Pembelian */
+.form-section {
+    padding: 20px 0 40px;
+}
+
+.form-box {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-box h3 {
+    text-align: center;
+    color: #0f172a;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 4px 0 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 12px;
+    background: #ffffff;
+    color: #1e293b;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #38bdf8;
+    border-color: #0284c7;
+}
+
+.btn-form {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.pesan-form {
+    min-height: 22px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.pesan-form.error {
+    color: #dc2626;
+}
+
+.pesan-form.success {
+    color: #16a34a;
+}
+
+@media (max-width: 640px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-box {
+        padding: 20px;
+    }
+}
+
+/* Struk Kasir */
+.kasir-section {
+    padding: 40px 0 60px;
+}
+
+.struk-box {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    border-top: 6px solid #0f172a;
+}
+
+.struk-header {
+    background-color: #f8fafc;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px dashed #cbd5e1;
+}
+
+.struk-header h3 {
+    font-size: 1.1rem;
+    color: #0f172a;
+}
+
+.struk-header p {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.struk-body {
+    padding: 20px 24px;
+}
+
+.baris {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.baris span {
+    color: #475569;
+}
+
+.baris.diskon strong {
+    color: #16a34a;
+}
+
+.baris.total {
+    font-size: 1.1rem;
+    color: #0f172a;
+    background-color: #f1f5f9;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.baris.kembalian strong {
+    color: #0284c7;
+    font-size: 1.05rem;
+}
+
+hr {
+    border: none;
+    border-top: 1px dashed #cbd5e1;
+    margin: 14px 0;
+}
+
+.struk-footer {
+    background-color: #f8fafc;
+    padding: 16px 20px;
+    text-align: center;
+    border-top: 2px dashed #cbd5e1;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+.struk-footer small {
+    display: block;
+    margin-top: 6px;
+    color: #94a3b8;
+}
+
+/* Footer */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.85rem;
+}
